@@ -1,0 +1,10 @@
+build/
+dist/
+release/
+__pycache__/
+*.pyc
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+venv/
+.venv/
